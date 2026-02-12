@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: #bfbfbf; /* grey background */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .container {
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 48px;
+      font-weight: 800;
+      color: #222;
+      margin-bottom: 40px;
+      letter-spacing: 1px;
+    }
+
+    button {
+      padding: 15px 40px;
+      font-size: 18px;
+      font-weight: bold;
+      border: none;
+      border-radius: 30px;
+      background: #000;
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    button:hover {
+      background: #333;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Welcome to Azeez's Web</h1>
+    <button onclick="goNext()">Next</button>
+  </div>
+
+  <script>
+    function goNext() {
+      window.location.href = "https://www.instagram.com/i_am_azeez07?igsh=MWl4OHpyM3E3ZHgzaQ%3D%3D&utm_source=qr";
+    }
+  </script>
+
+</body>
+</html>
